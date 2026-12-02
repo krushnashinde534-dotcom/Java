@@ -18,7 +18,7 @@ public class Largest {
         } else {
             System.out.println("Largest number is: " + c);
         }
-
+        
         sc.close();
     }
     
