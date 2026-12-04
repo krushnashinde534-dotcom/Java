@@ -2,7 +2,7 @@
 public class Sum {
     public static void main(String[] args) {
         int a = 60;
-        int b = 20;
+        int b = 15;
 
         int sum = a + b;
 
