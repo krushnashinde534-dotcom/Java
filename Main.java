@@ -5,6 +5,6 @@ class Main {
         int c = 348;
         int sum = a + b + c;
 
-        System.out.println("Addition = " + sum);
+        System.out.println("Addition of " + a + ", " + b + ", and " + c + " = " + sum);
     }
 }
