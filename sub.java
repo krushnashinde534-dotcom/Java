@@ -3,9 +3,9 @@ public class sub {
         int a = 105;
         int b = 45;
 
-        int difference = a - b;
+        int subtraction = a - b;
 
-        System.out.println("Difference = " + difference);
+        System.out.println("Subtraction of " +  a + " and " + b + " =" + " = " + subtraction);
     }
     
 }
