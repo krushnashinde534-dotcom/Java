@@ -1,6 +1,6 @@
 class Student {
     String name = "Krushna Shinde";
-    int age = 20;
+    int age = 21;
 
     void display() {
         System.out.println("Name: " + name);
