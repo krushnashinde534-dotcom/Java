@@ -5,7 +5,7 @@ public class sub {
 
         int subtraction = a - b;
 
-        System.out.println("Subtraction of " +  a + " and " + b + " =" + " = " + subtraction);
+        System.out.println("Subtraction of " +  a + " and " + b + " is: " + subtraction);
     }
     
 }
