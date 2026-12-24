@@ -23,7 +23,7 @@ public class StudentGrade {
         } else if (marks >= 60) {
             System.out.println("Grade: B");
         } else if (marks >= 40) {
-            System.out.println("Grade: C");
+            System.out.println("Grade: B+");
         } else {
             System.out.println("Result: Fail Try Again a single sheet of paper can't decide your future, keep trying and you will succeed.");
         }
