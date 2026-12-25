@@ -1,7 +1,7 @@
 public class Reverse {
     public static void main(String[] args) {
 
-        int num = 9676;
+        int num = 78955;
         int reverse = 0;
 
         while (num != 0) {
