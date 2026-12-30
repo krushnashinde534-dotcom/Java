@@ -105,3 +105,4 @@ Data Structures     █████░░░░░ Learning
 <p align="center">
   ⭐ Thanks for visiting my repository! Keep learning and keep coding! 🚀
 </p>
+<p><h3><marquee> Krushna Shinde</marquee> </h3> </p>
